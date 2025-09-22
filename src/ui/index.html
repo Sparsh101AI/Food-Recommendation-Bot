@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Food Agent</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+
+<body>
+  <div class="wrap">
+    <h1>Food Agent</h1>
+    <div class="muted">Add cuisine, city, dietary needs, and a price hint.</div>
+
+    <div class="card">
+      <form id="f">
+        <input id="cuisine" placeholder="cuisine (sushi, tacos)" />
+        <input id="location" placeholder="location (Toronto)" />
+        <input id="dietary" placeholder="dietary (vegan/halal)" />
+        <input id="maxPrice" placeholder="max price ($, $$, ≤25)" />
+        <button id="go">Recommend</button>
+      </form>
+
+      <div id="results"></div>
+    </div>
+  </div>
+
+  <div id="loading" class="loading">
+    <div class="spinner"></div>
+  </div>
+
+  <script type="module" src="/script.js"></script>
+</body>
+
+</html>

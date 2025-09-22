@@ -1,0 +1,15 @@
+name = "food-agent"
+main = "dist/worker.js"
+compatibility_date = "2024-10-01"
+
+[ai]
+binding = "AI"
+remote = true
+
+[assets]
+directory = "src/ui"
+
+[[kv_namespaces]]
+binding = "FOOD_KV"
+id = "0c99c6f7252542cb9a6938f6a43bde7c"
+preview_id = "73843a53661b49d49d2fc0b0e5d61272"
